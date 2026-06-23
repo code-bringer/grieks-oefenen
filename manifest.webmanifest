@@ -1,0 +1,14 @@
+{
+  "name": "Grieks Oefenen — Klas 1",
+  "short_name": "Grieks",
+  "description": "Oefen je Griekse woordenschat voor klas 1 met slim herhalen en punten.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#14102e",
+  "theme_color": "#1b1740",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

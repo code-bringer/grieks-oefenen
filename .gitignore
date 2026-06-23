@@ -1,0 +1,11 @@
+# Bronmateriaal (niet publiceren)
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Lokale Claude-instellingen
+.claude/

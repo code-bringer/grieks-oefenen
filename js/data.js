@@ -1,0 +1,240 @@
+/*
+ * Woordenlijst Grieks klas 1 — brondata
+ * ------------------------------------------------------------------
+ * Elk woord:
+ *   gr    : het Griekse woord (zoals in de lijst, ik-persoon bij ww.)
+ *   info  : naamval / woordsoort-aanvulling (bijv. "+ gen.", "bijwoord")
+ *   nl    : Nederlandse betekenis(sen), gescheiden door komma's
+ *   grp   : groep waarin het woord NIEUW geleerd wordt (1A ... 3A)
+ *   also  : (optioneel) groepen waarin het als herhaling terugkomt
+ *   basic : true = basiswoord (dikgedrukt in de lijst, voor ELK proefwerk)
+ *   ex    : (optioneel) voorbeeldzin of grammaticale opmerking
+ *
+ * LET OP: het onderscheid basiswoord (dikgedrukt) kon niet 100%
+ * betrouwbaar uit de PDF worden gehaald. Controleer de `basic`-vlaggen
+ * desgewenst tegen de originele lijst en pas ze hier aan.
+ *
+ * Kwartaalindeling:
+ *   kwartaal 2 = 1A t/m 1D
+ *   kwartaal 3 = 2A + 2B
+ *   kwartaal 4 = 2C, 2D + 3A
+ */
+
+window.VOCAB = [
+  /* ===================== 1A ===================== */
+  { gr: "ὁ, ἡ, τό", nl: "de, het", grp: "1A", basic: true, ex: "ὁ ἀδελφός – de broer / ἀδελφός – een broer" },
+  { gr: "ἐν", info: "+ dat.", nl: "in, op, bij", grp: "1A", basic: true, ex: "ἐν τῇ οἰκίᾳ – in het huis" },
+  { gr: "δέ, δ’", nl: "en, maar", grp: "1A", basic: true, ex: "Staat altijd op de tweede plek; na een komma vertalen, na een punt mag het." },
+  { gr: "ἡ οἰκία", nl: "huis", grp: "1A", basic: true },
+  { gr: "πλησίον", info: "+ gen.", nl: "dichtbij", grp: "1A", basic: true, ex: "πλησίον τῆς οἰκίας – dichtbij het huis" },
+  { gr: "ἡ ἀγορά", nl: "markt", grp: "1A", also: ["3A"] },
+  { gr: "καθεύδω", nl: "slapen", grp: "1A", also: ["2A"] },
+  { gr: "καί", nl: "en, ook", grp: "1A", basic: true },
+  { gr: "ὁ ἀδελφός", nl: "broer", grp: "1A" },
+  { gr: "ἡ ἀδελφή", nl: "zus", grp: "1A" },
+  { gr: "ὁ δοῦλος", nl: "slaaf", grp: "1A", also: ["3A"] },
+  { gr: "οὐ, οὐκ, οὐχ", nl: "niet", grp: "1A", basic: true, ex: "οὐ δοῦλος, οὐκ ἀδελφή, οὐχ ὁ δοῦλος", also: ["1C", "2B", "2C"] },
+  { gr: "ἀλλά, ἀλλ’", nl: "maar", grp: "1A", basic: true, also: ["1D"] },
+  { gr: "ἐκτός", info: "+ gen.", nl: "buiten", grp: "1A", basic: true, ex: "ἐκτὸς τῆς οἰκίας – buiten het huis", also: ["1D", "2A"] },
+  { gr: "πρό", info: "+ gen.", nl: "voor", grp: "1A", basic: true, ex: "πρὸ τῆς οἰκίας – voor het huis" },
+  { gr: "ἡ θύρα", nl: "deur", grp: "1A", basic: true },
+  { gr: "γάρ", nl: "want, immers", grp: "1A", basic: true },
+  { gr: "φυλάττω", nl: "bewaken", grp: "1A" },
+  { gr: "ἐξαίφνης", nl: "plotseling", grp: "1A", basic: true },
+  { gr: "κρύπτω", nl: "verbergen", grp: "1A" },
+  { gr: "δύο", nl: "twee", grp: "1A", basic: true },
+  { gr: "ὁ ἄνθρωπος", nl: "mens, man", grp: "1A", basic: true },
+  { gr: "λύω", nl: "losmaken", grp: "1A", basic: true },
+
+  /* ===================== 1B ===================== */
+  { gr: "μέν", nl: "onvertaald", grp: "1B", basic: true, ex: "Geeft aan dat er een tweede zin volgt, ingeleid door δέ.", also: ["2A", "2B"] },
+  { gr: "ἀκούω", info: "+ acc. of gen.", nl: "horen, luisteren (naar)", grp: "1B", ex: "Ἀκούω τὴν θύραν. – Ik hoor de deur. / Ἀκούω τοῦ δούλου. – Ik hoor de slaaf." },
+  { gr: "αὖθις", nl: "weer, opnieuw", grp: "1B" },
+  { gr: "οὖν", nl: "dan, dus", grp: "1B" },
+  { gr: "νῦν", nl: "nu", grp: "1B", basic: true },
+  { gr: "ἔτι", nl: "nog", grp: "1B", also: ["2B"] },
+  { gr: "ἔπειτα", nl: "daarna, vervolgens", grp: "1B", also: ["2B", "2C"] },
+  { gr: "λέγω", nl: "zeggen, spreken", grp: "1B", basic: true, also: ["3A"] },
+  { gr: "ὦ", nl: "onvertaald", grp: "1B", ex: "Staat voor een vocativus." },
+  { gr: "ἐγώ", nl: "ik", grp: "1B", basic: true },
+  { gr: "ὅτι", nl: "dat, omdat", grp: "1B", also: ["1D"] },
+  { gr: "ἡμεῖς", info: "nom.", nl: "wij", grp: "1B", also: ["1D"] },
+  { gr: "ἡμᾶς", info: "acc.", nl: "ons", grp: "1B", ex: "Ὁ δοῦλος ἡμᾶς φυλάττει. – De slaaf bewaakt ons.", also: ["1D"] },
+  { gr: "ἀγαθός", info: "bijv. naamw.", nl: "goed", grp: "1B", basic: true, ex: "Ὁ ἀγαθὸς δοῦλος ἡμᾶς φυλάττει. – De goede slaaf bewaakt ons." },
+  { gr: "εὖ", info: "bijwoord", nl: "goed", grp: "1B", ex: "Ὁ δοῦλος ἡμᾶς εὖ φυλάττει. – De slaaf bewaakt ons goed.", also: ["2D"] },
+  { gr: "ἐστί(ν)", nl: "(hij/zij/het) is", grp: "1B", basic: true, also: ["2A"] },
+  { gr: "ὥσπερ", nl: "zoals, alsof", grp: "1B", also: ["2A"] },
+  { gr: "πολλάκις", nl: "vaak", grp: "1B", basic: true },
+  { gr: "τὸ ἔργον", nl: "werk", grp: "1B", also: ["2C"] },
+  { gr: "πράττω", nl: "doen", grp: "1B" },
+  { gr: "ἡ βία", nl: "geweld", grp: "1B" },
+
+  /* ===================== 1C ===================== */
+  { gr: "πρός", info: "+ acc.", nl: "naar, tegen, tot", grp: "1C", basic: true, ex: "πρὸς τὴν οἰκίαν – naar het huis" },
+  { gr: "βλέπω", nl: "kijken", grp: "1C" },
+  { gr: "μετά, μετ’, μεθ’", info: "+ acc.", nl: "na", grp: "1C", basic: true, ex: "μετὰ τὴν ἀγοράν – na de markt" },
+  { gr: "μετὰ ταῦτα", nl: "daarna", grp: "1C" },
+  { gr: "ὀλίγος", nl: "weinig", grp: "1C", basic: true },
+  { gr: "ὁ χρόνος", nl: "tijd", grp: "1C" },
+  { gr: "βαίνω", nl: "gaan", grp: "1C", basic: true },
+  { gr: "ἐθέλω", nl: "willen", grp: "1C", basic: true },
+  { gr: "ὁ φόβος", nl: "angst", grp: "1C" },
+  { gr: "ἔχω", nl: "hebben", grp: "1C", basic: true, also: ["2A", "2B"] },
+  { gr: "εἶχε(ν)", nl: "(hij/zij/het) had", grp: "1C", ex: "imperfectum 3e ev. van ἔχω" },
+  { gr: "τί", nl: "wat, waarom", grp: "1C", basic: true, also: ["2B", "2D"] },
+  { gr: "ἐγείρω", nl: "wekken, wakker maken", grp: "1C" },
+  { gr: "πέμπω", nl: "sturen", grp: "1C" },
+  { gr: "ποιέω", nl: "doen, maken", grp: "1C", basic: true },
+  { gr: "τοῦτο", nl: "dit, dat", grp: "1C", basic: true, also: ["1D"] },
+  { gr: "ἤ", nl: "of", grp: "1C", basic: true, ex: "Let op de spiritus lenis: è (vergelijk ἡ = de/het, spiritus asper: hè)" },
+  { gr: "σύ", nl: "jij", grp: "1C", basic: true },
+  { gr: "μένω", nl: "wachten, blijven", grp: "1C", basic: true },
+  { gr: "τότε", nl: "op dat moment", grp: "1C", basic: true, also: ["1D"] },
+  { gr: "δέω", nl: "vastbinden", grp: "1C", basic: true },
+  { gr: "βοάω", nl: "schreeuwen", grp: "1C", basic: true },
+  { gr: "οὐδείς", nl: "niemand, geen (enkel)", grp: "1C", ex: "Οὐδεὶς πρὸς τὴν οἰκίαν βαίνει. – Niemand gaat naar het huis." },
+  { gr: "ὁ πατήρ", nl: "vader", grp: "1C", basic: true },
+  { gr: "τε καί", nl: "en", grp: "1C" },
+  { gr: "ἡ μήτηρ", nl: "moeder", grp: "1C", basic: true },
+  { gr: "ἐπί, ἐπ’, ἐφ’", info: "+ acc.", nl: "naar, op ... af", grp: "1C", basic: true, ex: "ἐπὶ τὴν οἰκίαν – op het huis af" },
+  { gr: "ἡ θυσία", nl: "offer", grp: "1C", also: ["2C"] },
+  { gr: "μόνον", info: "bijwoord", nl: "slechts, alleen", grp: "1C" },
+
+  /* ===================== 1D ===================== */
+  { gr: "ὅτε", nl: "toen, wanneer", grp: "1D", basic: true, ex: "Ὅτε εἰς τὴν οἰκίαν ἐβαίνον, τοῦ ἀδελφοῦ ἤκουον. – Toen ik naar huis ging, hoorde ik mijn broer." },
+  { gr: "ἡμῶν", info: "gen.", nl: "(van) ons", grp: "1D", ex: "Ὁ δοῦλος ἡμῶν καθεύδει. – De slaaf van ons / onze slaaf slaapt." },
+  { gr: "οὕτω(ς)", nl: "zo", grp: "1D", basic: true },
+  { gr: "μάλα", info: "bijwoord", nl: "zeer, erg", grp: "1D", basic: true, ex: "Μάλα πολλάκις καθεύδει. – Hij slaapt erg vaak." },
+  { gr: "τὸ τέκνον", nl: "kind", grp: "1D", basic: true, also: ["2A"] },
+  { gr: "εἰς", info: "+ acc.", nl: "naar, ... in", grp: "1D", basic: true, ex: "Let op de spiritus lenis: eis. εἰς τὴν οἰκίαν – naar het huis / het huis in" },
+  { gr: "εἷς", nl: "één", grp: "1D", ex: "Let op de spiritus asper: heis" },
+  { gr: "ἡ τύχη", nl: "lot, lotgeval", grp: "1D", basic: true, also: ["2D"] },
+  { gr: "κακός", nl: "slecht", grp: "1D", basic: true, also: ["2A"] },
+  { gr: "ἡ κόρη", nl: "meisje, dochter", grp: "1D", also: ["2A"] },
+  { gr: "ἄλλος", nl: "ander", grp: "1D", ex: "ὁ ἄλλος – de ander" },
+  { gr: "γιγνώσκω", nl: "inzien, leren kennen, weten", grp: "1D", basic: true, also: ["2A"] },
+  { gr: "διά, δι’", info: "+ acc.", nl: "door", grp: "1D", basic: true, ex: "διὰ τὴν τύχην – door het lot", also: ["2B"] },
+  { gr: "διὰ τοῦτο", nl: "daarom", grp: "1D", basic: true, also: ["2B"] },
+  { gr: "αὐτοῦ", info: "bijwoord", nl: "hier, daar", grp: "1D", also: ["2D"] },
+  { gr: "αὐτόν", info: "acc.", nl: "hem", grp: "1D", also: ["2D"] },
+  { gr: "ἐνταῦθα", nl: "daar", grp: "1D", basic: true },
+  { gr: "λείπω", nl: "verlaten, achterlaten", grp: "1D", basic: true, also: ["3A"] },
+  { gr: "γεραιός", nl: "oud", grp: "1D", also: ["3A"] },
+  { gr: "ὁ μέν ... ὁ δέ", nl: "de een ... de ander", grp: "1D", basic: true, ex: "Ὁ μὲν καθεύδει, ὁ δὲ οὐκ. – De een slaapt, de ander niet." },
+  { gr: "φέρω", nl: "brengen, dragen", grp: "1D", basic: true },
+  { gr: "σύν", info: "+ dat.", nl: "met", grp: "1D", basic: true, ex: "σὺν τῇ κόρῃ – met het meisje" },
+  { gr: "τὸ στόμα, -ματος", nl: "mond", grp: "1D" },
+  { gr: "ἔξω", nl: "buiten, naar buiten", grp: "1D", ex: "tegenover ἐκτός + gen.", also: ["2A"] },
+
+  /* ===================== 2A ===================== */
+  { gr: "ἐκ, ἐξ", info: "+ gen.", nl: "uit", grp: "2A", basic: true, ex: "ἐξ οἰκίας – uit een huis" },
+  { gr: "αἱ Ἀθῆναι", nl: "(de stad) Athene", grp: "2A" },
+  { gr: "μακρός", nl: "lang", grp: "2A", basic: true },
+  { gr: "ἡ ὁδός", nl: "weg", grp: "2A", ex: "Ἡ ὁδός μακρά ἐστίν. – De weg is lang.", also: ["2C"] },
+  { gr: "χαλεπός", nl: "moeilijk", grp: "2A", also: ["3A"] },
+  { gr: "πολλοί", info: "nom. mv.", nl: "veel", grp: "2A", basic: true },
+  { gr: "ὅμως", nl: "toch", grp: "2A", basic: true },
+  { gr: "ὁ υἱός", nl: "zoon", grp: "2A", also: ["3A"] },
+  { gr: "ὁ θεός", nl: "god", grp: "2A", basic: true },
+  { gr: "θεῖος", nl: "goddelijk", grp: "2A" },
+  { gr: "ὁ ἰατρός", nl: "arts, dokter", grp: "2A" },
+  { gr: "ὁ θάνατος", nl: "dood", grp: "2A", basic: true, ex: "Ὁ θάνατος κακὸς ἐστίν. – De dood is slecht." },
+  { gr: "ὡς", nl: "als, zoals", grp: "2A", also: ["3A"] },
+  { gr: "ἡ νόσος", nl: "ziekte", grp: "2A" },
+  { gr: "παύω", nl: "beëindigen", grp: "2A" },
+  { gr: "περί", info: "+ gen.", nl: "over", grp: "2A", basic: true, ex: "Λέγω περὶ τοῦ θανάτου. – Ik spreek over de dood." },
+  { gr: "ἡ γνώμη", nl: "mening", grp: "2A" },
+  { gr: "καλός", nl: "mooi", grp: "2A", basic: true },
+  { gr: "δή", nl: "dan, dus", grp: "2A", basic: true },
+  { gr: "ἤδη", nl: "al, reeds", grp: "2A", basic: true },
+  { gr: "φίλος", info: "+ dat.", nl: "geliefd (aan)", grp: "2A", ex: "φίλος τῷ θεῷ – geliefd aan de god" },
+  { gr: "ἡ λύπη", nl: "verdriet", grp: "2A" },
+  { gr: "παρέχω", nl: "verschaffen, geven", grp: "2A", basic: true },
+  { gr: "ὁ ἥλιος", nl: "zon", grp: "2A" },
+  { gr: "πάσχω", nl: "lijden, doorstaan", grp: "2A", basic: true },
+  { gr: "ἆρα", nl: "onvertaald", grp: "2A", basic: true, ex: "Leidt een vraag in." },
+  { gr: "μέντοι", nl: "maar, echter", grp: "2A" },
+  { gr: "ἔξεστι(ν)", nl: "het is mogelijk", grp: "2A", basic: true, ex: "Ἔξεστι τῷ δούλῳ λέγειν. – Het is mogelijk voor de slaaf te spreken." },
+  { gr: "δεῖ", nl: "het is nodig", grp: "2A", basic: true, ex: "Ἀκούειν δεῖ. – Het is nodig te luisteren." },
+  { gr: "εἰ", nl: "als", grp: "2A", basic: true },
+  { gr: "μέλλω", nl: "op het punt staan, zullen, van plan zijn", grp: "2A", basic: true },
+  { gr: "πάρειμι", nl: "aanwezig zijn", grp: "2A", basic: true, also: ["2C"] },
+  { gr: "σπεύδω", nl: "zich haasten", grp: "2A" },
+  { gr: "πείθω", nl: "overtuigen", grp: "2A", basic: true },
+
+  /* ===================== 2B ===================== */
+  { gr: "μόλις", nl: "met moeite", grp: "2B" },
+  { gr: "ἥκω", nl: "komen, gekomen zijn", grp: "2B", basic: true },
+  { gr: "δακρύω", nl: "huilen", grp: "2B" },
+  { gr: "χαίρω", nl: "blij zijn", grp: "2B", basic: true },
+  { gr: "ὁ δαίμων, -μονος", nl: "god", grp: "2B", ex: "tegenover ὁ θεός", also: ["2C"] },
+  { gr: "ἡ πόλις", nl: "stad", grp: "2B", basic: true },
+  { gr: "ζητέω", nl: "zoeken", grp: "2B", basic: true },
+  { gr: "ἐκεῖ", nl: "daar", grp: "2B" },
+  { gr: "ἡ ὥρα", nl: "tijd", grp: "2B" },
+  { gr: "ἐν νῷ ἔχω", nl: "van plan zijn", grp: "2B", also: ["3A"] },
+  { gr: "κωλύω", nl: "verhinderen, tegenhouden", grp: "2B" },
+  { gr: "ὁ ξένος", nl: "gast, vreemdeling", grp: "2B", basic: true, also: ["2C"] },
+  { gr: "διά, δι’", info: "+ gen.", nl: "door", grp: "2B", basic: true, ex: "Βαίνω διὰ τῆς οἰκίας. – Ik ga door het huis." },
+  { gr: "τίνες", nl: "wie", grp: "2B", basic: true, also: ["2D"] },
+  { gr: "διὰ τί", nl: "waarom", grp: "2B", basic: true },
+  { gr: "πόθεν", nl: "waarvandaan", grp: "2B" },
+  { gr: "τὸ ἱερόν", nl: "heiligdom, tempel", grp: "2B", basic: true, also: ["2C", "2D"] },
+  { gr: "ἐπειδή", nl: "nadat, omdat", grp: "2B", basic: true, also: ["2C"] },
+  { gr: "οὐκέτι", nl: "niet meer", grp: "2B" },
+
+  /* ===================== 2C ===================== */
+  { gr: "ἐπεί", nl: "nadat, omdat", grp: "2C", basic: true },
+  { gr: "ἐμός", nl: "mijn", grp: "2C", basic: true },
+  { gr: "εἰμί", nl: "zijn", grp: "2C", basic: true },
+  { gr: "ἡ τελευτή", nl: "einde", grp: "2C", also: ["3A"] },
+  { gr: "ὁ οἶνος", nl: "wijn", grp: "2C" },
+  { gr: "τὸ ὕδωρ, ὕδατος", nl: "water", grp: "2C", basic: true },
+  { gr: "πρῶτος", nl: "eerst", grp: "2C", basic: true },
+  { gr: "πρίν", nl: "alvorens te, voordat", grp: "2C", basic: true, ex: "Ἔλεγον, πρὶν τὸν δοῦλον λύειν. – Ik sprak, voordat ik de slaaf losmaakte." },
+  { gr: "ἡ ἡμέρα", nl: "dag", grp: "2C", basic: true },
+  { gr: "ἕκαστος", nl: "elk, ieder", grp: "2C", basic: true },
+  { gr: "τὸ σῶμα, -ματος", nl: "lichaam", grp: "2C", basic: true },
+  { gr: "ὅλος", nl: "heel", grp: "2C", basic: true },
+  { gr: "ἡ νύξ, νυκτός", nl: "nacht", grp: "2C", basic: true },
+  { gr: "ὁ ποταμός", nl: "rivier", grp: "2C" },
+  { gr: "θύω", nl: "offeren", grp: "2C" },
+  { gr: "ὁ παῖς, παιδός", nl: "kind, zoon", grp: "2C", basic: true },
+  { gr: "οὗ", nl: "waar", grp: "2C", ex: "Let op de spiritus asper: hoe" },
+
+  /* ===================== 2D ===================== */
+  { gr: "εὐτυχέω", nl: "geluk hebben, blij zijn", grp: "2D" },
+  { gr: "ὁ θεράπων, -ποντος", nl: "dienaar", grp: "2D" },
+  { gr: "ὀνομάζω", nl: "noemen", grp: "2D", basic: true },
+  { gr: "ἡ ψυχή", nl: "ziel", grp: "2D" },
+  { gr: "ἀμφότερος", nl: "beide", grp: "2D", basic: true },
+  { gr: "αὐτός", nl: "zelf", grp: "2D", basic: true },
+  { gr: "τις", nl: "iemand", grp: "2D", basic: true },
+  { gr: "δῆλος", nl: "duidelijk", grp: "2D" },
+  { gr: "γελάω", nl: "lachen", grp: "2D" },
+
+  /* ===================== 3A ===================== */
+  { gr: "ὡς τάχιστα", nl: "zo snel mogelijk", grp: "3A" },
+  { gr: "ἔλιπον", nl: "verlaten, achterlaten", grp: "3A", basic: true, ex: "aoristus van λείπω" },
+  { gr: "εἶπον", nl: "zeggen, spreken", grp: "3A", basic: true, ex: "aoristus van λέγω" },
+  { gr: "πίνω", nl: "drinken", grp: "3A", basic: true },
+  { gr: "ἔπιον", nl: "drinken", grp: "3A", ex: "aoristus van πίνω" },
+  { gr: "ὧδε", nl: "zo", grp: "3A", basic: true },
+  { gr: "ἡ χώρα", nl: "streek", grp: "3A" },
+  { gr: "ἔρχομαι", nl: "gaan, komen", grp: "3A", basic: true, ex: "uitgang -ομαι komt in serie 4" },
+  { gr: "ἦλθον", nl: "gaan, komen", grp: "3A", basic: true, ex: "aoristus van ἔρχομαι" },
+  { gr: "ἤθελον", nl: "willen", grp: "3A", ex: "imperfectum van ἐθέλω" },
+  { gr: "τέλος", nl: "tenslotte", grp: "3A", basic: true },
+  { gr: "νέος", nl: "nieuw, jong", grp: "3A", basic: true },
+  { gr: "ὁράω", nl: "zien", grp: "3A", basic: true },
+  { gr: "εἶδον", nl: "zien", grp: "3A", basic: true, ex: "aoristus van ὁράω" },
+];
+
+/* Groep -> kwartaal */
+window.QUARTERS = {
+  2: { label: "Kwartaal 2", groups: ["1A", "1B", "1C", "1D"] },
+  3: { label: "Kwartaal 3", groups: ["2A", "2B"] },
+  4: { label: "Kwartaal 4", groups: ["2C", "2D", "3A"] },
+};
+
+window.GROUP_ORDER = ["1A", "1B", "1C", "1D", "2A", "2B", "2C", "2D", "3A"];
